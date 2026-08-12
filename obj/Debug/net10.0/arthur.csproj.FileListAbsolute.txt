@@ -1,0 +1,14 @@
+C:\Users\Aluno\Downloads\arthur\bin\Debug\net10.0\arthur.exe
+C:\Users\Aluno\Downloads\arthur\bin\Debug\net10.0\arthur.deps.json
+C:\Users\Aluno\Downloads\arthur\bin\Debug\net10.0\arthur.runtimeconfig.json
+C:\Users\Aluno\Downloads\arthur\bin\Debug\net10.0\arthur.dll
+C:\Users\Aluno\Downloads\arthur\bin\Debug\net10.0\arthur.pdb
+C:\Users\Aluno\Downloads\arthur\obj\Debug\net10.0\arthur.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aluno\Downloads\arthur\obj\Debug\net10.0\arthur.AssemblyInfoInputs.cache
+C:\Users\Aluno\Downloads\arthur\obj\Debug\net10.0\arthur.AssemblyInfo.cs
+C:\Users\Aluno\Downloads\arthur\obj\Debug\net10.0\arthur.csproj.CoreCompileInputs.cache
+C:\Users\Aluno\Downloads\arthur\obj\Debug\net10.0\arthur.dll
+C:\Users\Aluno\Downloads\arthur\obj\Debug\net10.0\refint\arthur.dll
+C:\Users\Aluno\Downloads\arthur\obj\Debug\net10.0\arthur.pdb
+C:\Users\Aluno\Downloads\arthur\obj\Debug\net10.0\arthur.genruntimeconfig.cache
+C:\Users\Aluno\Downloads\arthur\obj\Debug\net10.0\ref\arthur.dll
